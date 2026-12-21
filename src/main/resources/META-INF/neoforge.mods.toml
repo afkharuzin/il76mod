@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="il76mod"
+version="1.0.0"
+displayName="IL-76 Mod"
+authors="Voce"
+description='''Adiciona um aviao de carga Ilyushin IL-76 pilotavel.'''
+
+[[dependencies.il76mod]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.il76mod]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"

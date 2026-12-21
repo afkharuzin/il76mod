@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["  I", "IBI", "I I"],
+  "key": { "I": { "item": "minecraft:iron_block" }, "B": { "item": "minecraft:blast_furnace" } },
+  "result": { "id": "il76mod:il76", "count": 1 }
+}
